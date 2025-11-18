@@ -1,0 +1,53 @@
+body {
+  color: #e6eef3;
+  background-color: #09171c;
+  padding: 20px;
+}
+#page{
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+#wrap{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.motor img{
+
+  width: 270px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 25px;
+}
+.motor{
+  text-align: center;
+  margin-top: 30px;
+}
+.kharid{
+  width: 75px;
+  height: 40px;
+  border-radius: 8px;
+  font: 20px "MRT_Domrol";
+  background-color: rgb(255, 219, 12);
+}
+.titr,.gheymat{
+  font: 25px "Arial";
+    margin-top:10px ;
+  margin-bottom:10px ;
+}
+.titr:lang(en) {
+  font-family: "Alkalami", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.titr:lang(fa) {
+  font-family: "MRT_Domrol", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.kharid:hover{
+  cursor: pointer;
+}

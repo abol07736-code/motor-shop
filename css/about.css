@@ -1,0 +1,90 @@
+body {
+  color: #e6eef3;
+  background-color: #09171c;
+  font-family: "MRT_Casablanca", "Arial", sans-serif;
+  padding: 40px;
+  margin: 0;
+}
+
+main {
+  width: 80%;
+  margin: 0 auto;
+}
+
+#about-box {
+  background-color: #101e24;
+  padding: 40px;
+  border-radius: 15px;
+  margin-top: 30px;
+}
+
+#header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+#header #img {
+  width: 70px;
+  height: 70px;
+  background-image: url("../images/god.jpg");
+  background-size: cover;
+  border-radius: 15px;
+  box-shadow: -2px 3px 20px rgb(133, 57, 208);
+  margin-left: 20px;
+}
+
+#header h1 {
+  font: bold 30px "MRT_Casablanca";
+  margin: 0;
+  line-height: 1.4;
+}
+
+#header p {
+  color: #9aa6b2;
+  margin: 0;
+  font: 16px "Arial";
+}
+
+#content h2 {
+  font: bold 22px "MRT_Casablanca";
+  color: rgb(255, 219, 12);
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+#content p {
+  color: #9aa6b2;
+  line-height: 1.8;
+  font: 18px "Arial";
+  margin-bottom: 20px;
+}
+
+#content ul {
+  list-style: none;
+  padding-right: 20px;
+}
+
+#content ul li {
+  background-color: #1d313a;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: #e6eef3;
+  font: 18px "MRT_Domrol";
+  position: relative;
+  width: 500px;
+}
+
+#footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #1d313a;
+  color: #9aa6b2;
+  font: 14px "Arial";
+}
+#why{
+  display: flex;
+  /* width: 100%; */
+}

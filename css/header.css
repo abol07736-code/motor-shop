@@ -1,0 +1,58 @@
+nav #wrapper {
+  display: flex;
+  background-color: #101e24;
+  padding: 15px;
+  justify-content: baseline;
+  border-radius: 15px;
+}
+#nav-links {
+  margin-left: auto;
+  /* width: 380px; */
+  font: bolder 20px "MRT_Casablanca";
+  margin:auto 0 auto auto;
+}
+#nav-links a {
+  margin: 0 20px;
+  text-decoration: none;
+  color:#9aa6b2;
+}
+#nav-links button{
+  font: bold 20px "MRT_Casablanca";
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin-left: 10px;
+}
+#nav-links button:hover{
+  cursor: pointer;
+}
+#profile {
+  display: flex;
+  /* line-height: 10px; */
+}
+#profile #img {
+  width: 48px;
+  height: 48px;
+  background-image: url("../images/god.jpg");
+  box-shadow: -2px 3px 20px rgb(133, 57, 208);
+  background-size: cover;
+  border-radius: 10px;
+}
+#profile h1,
+p {
+  margin: 0;
+  padding-left: 15px;
+}
+#profile h1{
+  font: bold 25px "MRT_Casablanca";
+line-height: 20px;
+}
+#profile p{
+  color:#9aa6b2;
+  font-family: "2  Homa";
+
+}
+body,header{
+  margin: 0;
+  padding: 0;
+  margin-top: 30px;
+}
